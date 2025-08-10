@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrokerPro - Your Trusted Brokerage Firm</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">BrokerPro</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#market">Market Analysis</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#account">Account</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#partnerships">Partnerships</a></li>
+        <li><button id="themeToggle">🌙</button></li>
+      </ul>
+      <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+ <section id="home" class="section home" data-aos="fade-up">
+      <div class="container home-content">
+        <div class="home-text">
+          <h1>Welcome to BrokerPro</h1>
+          <p>Your trusted partner in smart investments and trading.</p>
+          <a href="#account" class="btn-primary">Open an Account</a>
+        </div>
+        <div class="home-image">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Trading" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="section about" data-aos="fade-up">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          BrokerPro has been empowering investors since 1998. Our mission is to provide transparent, secure, and innovative brokerage services. Meet our leadership team:
+        </p>
+        <div class="team-cards">
+          <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="CEO" />
+            <h3>John Smith</h3>
+            <p>CEO & Founder</p>
+          </div>
+          <div class="card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="CTO" />
+            <h3>Mary Johnson</h3>
+            <p>CTO</p>
+          </div>
+ <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="CFO" />
+            <h3>Robert Lee</h3>
+            <p>CFO</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services" data-aos="fade-up">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+          <div class="card">
+            <h3>Trading Platforms</h3>
+            <p>Access to multiple advanced trading platforms including web, mobile, and desktop apps.</p>
+          </div>
+          <div class="card">
+            <h3>Investment Products</h3>
+            <p>Diversify your portfolio with stocks, forex, commodities, and cryptocurrencies.</p>
+          </div>
+          <div class="card">
+            <h3>Account Types</h3>
+            <p>Choose from Individual, Joint, Corporate accounts with competitive fees.</p>
+          </div>
+          <div class="card">
+            <h3>Expert Support</h3>
+            <p>Our experts provide personalized investment advice and 24/7 support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Analysis -->
+
+<section id="market" class="section market" data-aos="fade-up">
+ <div class="container">
+        <h2>Market Analysis</h2>
+        <p>Stay updated with the latest market trends and real-time data.</p>
+        <canvas id="marketChart" width="600" height="300"></canvas>
+        <div class="news-ticker">
+          <marquee behavior="scroll" direction="left">
+            Latest: S&P 500 hits new record | Oil prices stabilize | Crypto markets rally
+          </marquee>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources" class="section resources" data-aos="fade-up">
+      <div class="container">
+        <h2>Resources</h2>
+        <div class="resources-grid">
+          <div class="card">
+            <h3>Webinars</h3>
+            <p>Join live sessions with market experts.</p>
+          </div>
+          <div class="card">
+            <h3>Tutorials</h3>
+            <p>Step-by-step guides for beginners and pros.</p>
+          </div>
+          <div class="card">
+            <h3>FAQs</h3>
+            <p>Answers to common questions about trading and accounts.</p>
+          </div>
+          <div class="card">
+            <h3>Downloadable Guides</h3>
+            <p>Comprehensive eBooks and reports to boost your knowledge.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Account Management -->
+    <section id="account" class="section account" data-aos="fade-up">
+      <div class="container">
+        <h2>Account Management</h2>
+        <div class="auth-forms">
+          <form id="loginForm" class="form" novalidate>
+            <h3>Login</h3>
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" required />
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" required minlength="6" />
+            <button type="submit" class="btn-primary">Login</button>
+          </form>
+
+          <form id="registerForm" class="form" novalidate>
+            <h3>Register</h3>
+            <label for="regName">Full Name</label>
+            <input type="text" id="regName" required />
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" required />
+            <label for="regPassword">Password</label>
+            <input type="password" id="regPassword" required minlength="6" />
+            <button type="submit" class="btn-primary">Sign Up</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog / News -->
+    <section id="blog" class="section blog" data-aos="fade-up">
+ <div class="container">
+        <h2>Blog & News</h2>
+        <div class="blog-grid">
+          <article class="blog-post card">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Market News" />
+            <h3>Understanding Stock Market Trends</h3>
+            <p>Learn how to interpret market fluctuations to maximize gains.</p>
+            <a href="#">Read More</a>
+          </article>
+          <article class="blog-post card">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="Forex Analysis" />
+            <h3>Forex Trading Basics</h3>
+            <p>Everything you need to know before entering the Forex market.</p>
+            <a href="#">Read More</a>
+          </article>
+          <article class="blog-post card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80" alt="Crypto Insights" />
+            <h3>Cryptocurrency Trends 2025</h3>
+            <p>Stay ahead of the curve with latest crypto market analysis.</p>
+            <a href="#">Read More</a>
+          </article>
+       
+<!--blog 2-->
+  <article class="blog-post">
+    <h3>Market Update: Stocks Rally</h3>
+    <p class="excerpt">
+      The stock market rallied today with gains in tech and energy sectors...
+    </p>
+    <p class="full-text" style="display:none;">
+      The stock market rallied today with gains in tech and energy sectors. Analysts believe this trend may continue due to favorable economic indicators and policy adjustments...
+    </p>
+    <button class="read-more-btn">Read More</button>
+  </article>
+
+  <div class="blog-post">
+    <h3>New Trading Platform Launched</h3>
+    <p class="excerpt">
+      Our firm just launched a new trading platform designed to improve user experience...
+    </p>
+    <p class="full-text" style="display:none;">
+      Our firm just launched a new trading platform designed to improve user experience with enhanced security, faster transactions, and intuitive design. Try it today!
+    </p>
+    <button class="read-more-btn">Read More</button>
+  </div>
+  
+
+</div>
+</div>
+</section>
+   
+
+<!-- Testimonials -->
+ <section id="testimonials" class="section testimonials" data-aos="fade-up">
+      <div class="container">
+        <h2>Client Testimonials</h2>
+        <div class="testimonial-cards">
+          <div class="testimonial-card card">
+            <p>"BrokerPro transformed my trading experience. Highly recommended!"</p>
+            <h4>- Alice M.</h4>
+          </div>
+          <div class="testimonial-card card">
+            <p>"Excellent platform and outstanding customer support."</p>
+            <h4>- Mark D.</h4>
+          </div>
+          <div class="testimonial-card card">
+            <p>"Secure and fast, perfect for all my investments."</p>
+            <h4>- Sophie L.</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partnerships -->
+    <section id="partnerships" class="section partnerships" data-aos="fade-up">
+      <div class="container">
+        <h2>Our Partnerships</h2>
+        <div class="partners-logos">
+          <img src="../../image1.jpg" alt="Partner 1" />
+          <img src="https://th.bing.com/th?id=OIF.bvlxdm4V6pam5L8kpQ49%2bA&w=158&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Partner 2" />
+          <img src="https://th.bing.com/th/id/OIP.GdR6mDCcJxR_Z8S1gpFSRwHaFe?w=255&h=189&c=7&r=0&o=7&pid=1.7&rm=3" alt="Partner 3" />
+          <img src="data:image/webp;base64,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" alt="Partner 4" />
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-section about-footer">
+        <h3>BrokerPro</h3>
+        <p>Your trusted partner in smart investing. © 2025 BrokerPro.</p>
+      </div>
+      <div class="footer-section links-footer">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#account">Account</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+     <div class="footer-section contact-footer">
+        <h4>Contact Us</h4>
+        <p>Email: support@brokerpro.com</p>
+        <p>Phone: +1 234 567 8901</p>
+        <p>Address: 123 Finance St, Wall Street, NY</p>
+      </div>
+      <div class="footer-section social-footer">
+        <h4>Follow Us</h4>
+        <a href="#" aria-label="Facebook">Facebook</a> |
+        <a href="#" aria-label="Twitter">Twitter</a> |
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
